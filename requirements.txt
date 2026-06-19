@@ -1,0 +1,19 @@
+# Required for the baseline + modelling notebook (must run)
+numpy
+pandas
+scikit-learn
+matplotlib
+
+# Required for the TurboRUL dashboard (app.py)
+streamlit
+plotly
+joblib
+# NOTE on deployment: the pickled model in artifacts/ was built with the versions below.
+# scikit-learn pickles are version-sensitive; if Streamlit Community Cloud resolves a different
+# scikit-learn, the app automatically retrains M2 from the bundled training data (same code), so
+# deployment still works. To force exact reproduction of the pickle, pin instead:
+#   scikit-learn==1.9.0   numpy==2.4.6   pandas==3.0.3   joblib==1.5.3   (built on Python 3.14.5)
+
+# Optional / stretch only (for the 1D-CNN section). Pick ONE; your call.
+# tensorflow    # simplest for a small 1D-CNN
+# torch         # if your team already uses PyTorch

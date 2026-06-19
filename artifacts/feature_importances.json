@@ -1,0 +1,244 @@
+{
+  "importances": [
+    {
+      "feature": "s4_mean5",
+      "importance": 0.615996
+    },
+    {
+      "feature": "s9_drift",
+      "importance": 0.094548
+    },
+    {
+      "feature": "s11_mean5",
+      "importance": 0.063937
+    },
+    {
+      "feature": "s11_drift",
+      "importance": 0.062733
+    },
+    {
+      "feature": "s13_drift",
+      "importance": 0.016766
+    },
+    {
+      "feature": "s14_drift",
+      "importance": 0.014263
+    },
+    {
+      "feature": "s12_drift",
+      "importance": 0.011905
+    },
+    {
+      "feature": "s14_mean5",
+      "importance": 0.009124
+    },
+    {
+      "feature": "s8_drift",
+      "importance": 0.008427
+    },
+    {
+      "feature": "s9_mean5",
+      "importance": 0.008136
+    },
+    {
+      "feature": "s20_drift",
+      "importance": 0.007317
+    },
+    {
+      "feature": "s15_drift",
+      "importance": 0.007268
+    },
+    {
+      "feature": "s7_drift",
+      "importance": 0.007128
+    },
+    {
+      "feature": "s21_mean5",
+      "importance": 0.006441
+    },
+    {
+      "feature": "s4_drift",
+      "importance": 0.00484
+    },
+    {
+      "feature": "s7_mean5",
+      "importance": 0.004787
+    },
+    {
+      "feature": "s12_mean5",
+      "importance": 0.004708
+    },
+    {
+      "feature": "s20_mean5",
+      "importance": 0.004023
+    },
+    {
+      "feature": "s15_mean5",
+      "importance": 0.003503
+    },
+    {
+      "feature": "s2_mean5",
+      "importance": 0.003475
+    },
+    {
+      "feature": "s21_drift",
+      "importance": 0.002933
+    },
+    {
+      "feature": "s11_now",
+      "importance": 0.002851
+    },
+    {
+      "feature": "s8_mean5",
+      "importance": 0.002579
+    },
+    {
+      "feature": "s13_mean5",
+      "importance": 0.002332
+    },
+    {
+      "feature": "s3_mean5",
+      "importance": 0.001927
+    },
+    {
+      "feature": "s17_mean5",
+      "importance": 0.00186
+    },
+    {
+      "feature": "s9_now",
+      "importance": 0.001817
+    },
+    {
+      "feature": "s14_now",
+      "importance": 0.00162
+    },
+    {
+      "feature": "s3_drift",
+      "importance": 0.001569
+    },
+    {
+      "feature": "s17_drift",
+      "importance": 0.00148
+    },
+    {
+      "feature": "s2_drift",
+      "importance": 0.001288
+    },
+    {
+      "feature": "s11_std5",
+      "importance": 0.001236
+    },
+    {
+      "feature": "s9_std5",
+      "importance": 0.001025
+    },
+    {
+      "feature": "s14_std5",
+      "importance": 0.001021
+    },
+    {
+      "feature": "s3_std5",
+      "importance": 0.000957
+    },
+    {
+      "feature": "s12_std5",
+      "importance": 0.000888
+    },
+    {
+      "feature": "s20_std5",
+      "importance": 0.000847
+    },
+    {
+      "feature": "s13_std5",
+      "importance": 0.000845
+    },
+    {
+      "feature": "s2_std5",
+      "importance": 0.000844
+    },
+    {
+      "feature": "s21_std5",
+      "importance": 0.000836
+    },
+    {
+      "feature": "s8_std5",
+      "importance": 0.00083
+    },
+    {
+      "feature": "s4_std5",
+      "importance": 0.000824
+    },
+    {
+      "feature": "s15_std5",
+      "importance": 0.0008
+    },
+    {
+      "feature": "s7_std5",
+      "importance": 0.000777
+    },
+    {
+      "feature": "s12_now",
+      "importance": 0.000654
+    },
+    {
+      "feature": "s2_now",
+      "importance": 0.000647
+    },
+    {
+      "feature": "s15_now",
+      "importance": 0.000636
+    },
+    {
+      "feature": "s7_now",
+      "importance": 0.000626
+    },
+    {
+      "feature": "s4_now",
+      "importance": 0.000615
+    },
+    {
+      "feature": "s21_now",
+      "importance": 0.000588
+    },
+    {
+      "feature": "s3_now",
+      "importance": 0.000574
+    },
+    {
+      "feature": "s20_now",
+      "importance": 0.000543
+    },
+    {
+      "feature": "s17_std5",
+      "importance": 0.00054
+    },
+    {
+      "feature": "s8_now",
+      "importance": 0.000376
+    },
+    {
+      "feature": "s13_now",
+      "importance": 0.000332
+    },
+    {
+      "feature": "s6_drift",
+      "importance": 0.000201
+    },
+    {
+      "feature": "s17_now",
+      "importance": 0.000191
+    },
+    {
+      "feature": "s6_std5",
+      "importance": 0.000145
+    },
+    {
+      "feature": "s6_mean5",
+      "importance": 1.3e-05
+    },
+    {
+      "feature": "s6_now",
+      "importance": 4e-06
+    }
+  ]
+}

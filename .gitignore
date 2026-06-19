@@ -1,0 +1,17 @@
+# Keep the deployed repo lean — the app uses ONLY the FD001 files.
+# Exclude the large FD002–FD004 datasets (~40 MB) the dashboard never touches.
+# Keep train_FD001.txt (3.5 MB): the retrain-on-boot fallback in app.py needs it if the
+# pickled model can't be unpickled on the host (scikit-learn version mismatch).
+CMAPSSData/train_FD002.txt
+CMAPSSData/train_FD003.txt
+CMAPSSData/train_FD004.txt
+CMAPSSData/test_FD002.txt
+CMAPSSData/test_FD003.txt
+CMAPSSData/test_FD004.txt
+CMAPSSData/RUL_FD002.txt
+CMAPSSData/RUL_FD003.txt
+CMAPSSData/RUL_FD004.txt
+
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
