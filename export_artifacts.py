@@ -2,8 +2,8 @@
 export_artifacts.py — reproduce the locked, leakage-safe M2 trajectory pipeline and freeze it
 into ./artifacts/ for the TurboRUL Streamlit app to load.
 
-This introduces NO new modelling. It re-runs the exact M2 path from `cmapss_rul.ipynb`
-(via turborul_core), reproduces the reported numbers (M2 val ~12.09 / test ~14.09), and then
+This introduces NO new modelling. It re-runs the exact locked M2 path (via turborul_core),
+reproduces the reported numbers (M2 val ~12.09 / test ~14.09), and then
 pickles the trained RandomForest + its trajectory-feature scaler, plus small JSON sidecars:
   - conformal q calibrated on M2 VALIDATION residuals (the model whose interval is shown),
   - the at-risk precision/recall sweep computed on VALIDATION (row-level, the locked VAL protocol),
@@ -76,7 +76,7 @@ if not repro_ok:
     sys.exit(1)
 
 # ---- 4. conformal q on M2 VALIDATION residuals (row-level, all held-out val cycles) ----
-# NOTE: the notebook's STRETCH-C section wrapped M1; the app shows M2's prediction, so its
+# NOTE: an earlier exploratory pass wrapped M1; the app shows M2's prediction, so its
 # interval must be calibrated on M2's own residuals (same conformal_q finite-sample method).
 val_res = np.abs(yv2 - pv2)
 conformal = {}

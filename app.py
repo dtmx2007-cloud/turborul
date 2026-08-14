@@ -1,11 +1,12 @@
 """
 TurboRUL — maintenance decision-support dashboard for turbofan Remaining Useful Life (C-MAPSS FD001).
 
-Every quantity shown here is produced by the locked modelling pipeline (cmapss_rul.ipynb): the
+Every quantity shown here is produced by the locked modelling pipeline (turborul_core.py +
+export_artifacts.py): the
 trajectory-feature RandomForest (M2), its split-conformal interval, the at-risk operating point, and
-the global feature importances — all loaded from ./artifacts (see export_artifacts.py). The app
-introduces NO new model or statistic; it recomputes M2's causal trajectory features identically via
-turborul_core, so its predictions match the notebook.
+the global feature importances — all loaded from ./artifacts. The app introduces NO new model or
+statistic; it recomputes M2's causal trajectory features identically via turborul_core, so its
+predictions match the exported model exactly.
 
 Run locally:  streamlit run app.py
 """

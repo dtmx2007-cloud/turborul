@@ -2,12 +2,12 @@
 turborul_core — single source of truth for the C-MAPSS FD001 RUL pipeline pieces
 that BOTH the artifact-export script and the TurboRUL Streamlit app depend on.
 
-Every function here is copied verbatim (only parameterised, not changed) from the locked
-modelling notebook `cmapss_rul.ipynb` so the app can never silently drift from the model that
-was actually trained and reported. Nothing here is new modelling — it is the same leakage-safe
+Every function here is the single locked definition of the pipeline, shared by the artifact
+export script and the app, so the served predictions can never silently drift from the model
+that was actually trained and reported. Nothing here is new modelling — it is the same leakage-safe
 M2 trajectory pipeline, factored out so there is exactly one definition of it.
 
-Locked decisions reproduced here (see CLAUDE.md):
+Locked modelling decisions:
   - RUL = max_cycle - current_cycle, clipped to RUL_CAP (125).
   - Zero-variance sensors decided on the TRAIN split only.
   - Engine-level 80/20 split, seed 42 (no engine in two splits).
@@ -18,7 +18,7 @@ import os
 import numpy as np
 import pandas as pd
 
-# ---- locked global constants (Check-in 2) ----
+# ---- locked global constants ----
 RNG = 42
 RUL_CAP = 125
 K_WIN = 5
@@ -125,7 +125,7 @@ def useful_sensors(tr, eps=1e-6):
 def traj_matrix(df, useful, k=K_WIN):
     """M2 trajectory features — per-engine, CAUSAL (own past/present only) -> leakage-safe.
 
-    Verbatim from the notebook's `traj_matrix`, with `useful` passed in rather than closed over.
+    Causal by construction: rolling windows and drift use only cycles <= t.
     Returns (d, X): d is df re-sorted by (unit, cycle); X is the 60-column feature frame whose
     rows align with d. Column order is *_now, *_mean{k}, *_std{k}, *_drift for each useful sensor.
     """
@@ -143,7 +143,7 @@ def traj_matrix(df, useful, k=K_WIN):
 
 def conformal_q(scores, alpha):
     """Finite-sample split-conformal half-width: the ceil((n+1)(1-alpha))-th smallest score.
-    Verbatim from the notebook's STRETCH-C section."""
+    """
     n = len(scores)
     k = min(int(np.ceil((n + 1) * (1 - alpha))), n)
     return float(np.sort(scores)[k - 1])
